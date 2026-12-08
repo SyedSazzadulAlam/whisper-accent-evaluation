@@ -1,0 +1,33 @@
+{
+  "model": "openai/whisper-base.en",
+  "revision": "911407f4214e0e1d82085af863093ec0b66f9cd6",
+  "chunk_seconds": 25,
+  "stride_seconds": 4,
+  "sample_rate": 16000,
+  "num_beams": 1,
+  "do_sample": false,
+  "device": "cpu",
+  "dtype": "torch.float32",
+  "transformers": "4.48.3",
+  "torch": "2.14.1+cpu",
+  "python": "3.13.18",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "dataset": "rtatman/speech-accent-archive/versions/2",
+  "metadata_sha256": "75f111e1ef5f1b4db3ca1f35181714cf4ffb15782cc4e774b7e5099dc2de2312",
+  "seed": 42,
+  "groups": [
+    "english",
+    "arabic",
+    "mandarin",
+    "spanish",
+    "french",
+    "korean"
+  ],
+  "n_per_group": 25,
+  "n_boot": 2000,
+  "reference_sha256": "18407fcb258859ce931d81027edb08c150c00cde4a029c05d0de75d48fd9a03b",
+  "run_id": "76430394b609d25b",
+  "scoring_normalization": "digitnorm_v2: standalone single digits verbalized; CER excludes spaces",
+  "scoring_reference_sha256": "18407fcb258859ce931d81027edb08c150c00cde4a029c05d0de75d48fd9a03b"
+}
